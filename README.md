@@ -1,5 +1,5 @@
 <p>
-<img src="assets/header.svg" alt="Monika, Beauty Validator. Validator and RPC provider" width="100%">
+<img src="assets/header.svg" alt="Beauty Validator, Monika. Validator and RPC provider" width="100%">
 </p>
 
 Independent validator and RPC provider. I operate nodes on Cosmos SDK, EVM and Polkadot networks and have joined 50+ testnets and mainnets, often at an early stage. Graduate of Validator School POSTHUMAN.
