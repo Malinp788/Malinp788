@@ -22,7 +22,6 @@ Independent validator and RPC provider. I operate nodes on Cosmos SDK, EVM and P
 | **Lava** mainnet | Validator | `lava@valoper15wvztmmneq8xcq7ajx2t0hp062jjznm68tll26` |
 | **Arkeo** mainnet | Validator | `arkeovaloper1xq5lknggw5vnuqp07tls95ajapurssjykjna36` |
 | **Odiseo** testnet | Validator | `odiseovaloper1zlx6vem6m9795apfp08we4q85x2m2788kshly2` |
-| **EigenLayer** | Operator | [Ditto Monika Operator](https://github.com/Malinp788/eigenlayer-operator) |
 
 ### Past experience
 
@@ -54,6 +53,8 @@ Over time I have supported every network available on Lava, archive nodes includ
 | **Other** | Bitcoin, NEAR, Stellar, Tezos, IOTA, Casper | Solana, NEAR, Stellar, Tezos, IOTA, Casper |
 
 **Archive data** is available on 20 of these chains: Ethereum, Arbitrum, Base, Optimism, Polygon, BNB Chain, Avalanche, Fantom, Hyperliquid, Tron, Tezos and IOTA, including several testnets.
+
+Previously I also ran archive nodes for NEAR mainnet and Axelar.
 
 ### Served previously
 
