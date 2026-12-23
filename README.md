@@ -38,7 +38,7 @@ Independent validator and RPC provider. I operate nodes on Cosmos SDK, EVM and P
 
 I serve RPC and API traffic through [Lava Network](https://www.lavanet.xyz/) on **38 chains: 23 mainnets and 15 testnets** (December 2026).
 
-Over time I have supported most of the networks available on Lava, archive nodes included.
+Over time I have supported most of the networks available on Lava.
 
 **Provider address:** `lava@1pew9nxdepfnap3mkkcmvkemls4c5uets9rqq2h`
 
@@ -51,10 +51,6 @@ Over time I have supported most of the networks available on Lava, archive nodes
 | **Cosmos** | Cosmos Hub, Axelar, Lava | Cosmos Hub, Axelar |
 | **Polkadot** | Asset Hub | Westend Asset Hub |
 | **Other** | Bitcoin, NEAR, Stellar, Tezos, IOTA, Casper | Solana, NEAR, Stellar, Tezos, IOTA, Casper |
-
-**Archive data** is available on 20 of these chains: Ethereum, Arbitrum, Base, Optimism, Polygon, BNB Chain, Avalanche, Fantom, Hyperliquid, Tron, Tezos and IOTA, including several testnets.
-
-Previously I also ran archive nodes for NEAR mainnet and Axelar.
 
 ### Served previously
 
