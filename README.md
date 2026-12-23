@@ -2,7 +2,7 @@
 <a href="https://github.com/Malinp788"><picture><source media="(max-width: 767px)" srcset="assets/phone/header.svg"><img src="assets/header.svg" alt="Beauty Validator, Monika. Validator and RPC provider" width="100%"></picture></a>
 </p>
 
-Independent validator and RPC provider. I operate nodes on Cosmos SDK, EVM and Polkadot networks and have joined 50+ testnets and mainnets, often at an early stage. Graduate of Validator School POSTHUMAN.
+### Independent validator and RPC provider. I operate nodes on Cosmos SDK, EVM and Polkadot networks and have joined 50+ testnets and mainnets, often at an early stage. Graduate of Validator School POSTHUMAN.
 
 <p>
 <a href="https://github.com/Malinp788"><picture><source media="(max-width: 767px)" srcset="assets/phone/title-validators.svg"><img src="assets/title-validators.svg" alt="Validators" width="100%" align="top"></picture></a>
