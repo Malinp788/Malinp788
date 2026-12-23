@@ -1,11 +1,7 @@
-<p>
-<a href="https://github.com/Malinp788"><picture><source media="(max-width: 767px)" srcset="assets/phone/header.a817fe5c.svg"><img src="assets/header.a59ba1cb.svg" alt="Beauty Validator, Monika. Validator and RPC provider" width="100%"></picture></a>
-</p>
-
-<h3 align="justify">Independent validator and RPC provider. I operate nodes on Cosmos SDK, EVM and Polkadot networks and have joined 50+ testnets and mainnets, often at an early stage. Graduate of Validator School POSTHUMAN.</h3>
-
-<p>
-<a href="https://github.com/Malinp788"><picture><source media="(max-width: 767px)" srcset="assets/phone/title-validators.3d95ea5a.svg"><img src="assets/title-validators.d22c79cb.svg" alt="Validator and Provider" width="100%" align="top"></picture></a>
+<h3 align="justify">
+<a href="https://github.com/Malinp788"><picture><source media="(max-width: 767px)" srcset="assets/phone/header.9e05b8a9.svg"><img src="assets/header.a7fd7aa0.svg" alt="Beauty Validator, Monika. Validator and RPC provider" width="100%" align="top"></picture></a>
+Independent validator and RPC provider. I operate nodes on Cosmos SDK, EVM and Polkadot networks and have joined 50+ testnets and mainnets, often at an early stage. Graduate of Validator School POSTHUMAN.<br>
+<a href="https://github.com/Malinp788"><picture><source media="(max-width: 767px)" srcset="assets/phone/title-validators.88cc0d32.svg"><img src="assets/title-validators.883bda6a.svg" alt="Validator and Provider" width="100%" align="top"></picture></a>
 <a href="https://exp.stakevillage.net/lava-mainnet/staking/lava@valoper15wvztmmneq8xcq7ajx2t0hp062jjznm68tll26"><picture><source media="(max-width: 767px)" srcset="assets/phone/validator-lava.4fc3e1f7.svg"><img src="assets/validator-lava.723dfa89.svg" alt="Lava mainnet validator, open in the Stake Village explorer" width="50%" align="top"></picture></a><a href="https://github.com/Malinp788"><picture><source media="(max-width: 767px)" srcset="assets/phone/completed-1.f9825626.svg"><img src="assets/completed-1.47eb1634.svg" alt="Completed roles: node operator in Lido with SSV (testnet and mainnet) and Lido with Obol (testnet); validator in Nillion (mainnet), Galactica, Nibiru, 0G and Entangle (testnets)" width="50%" align="top"></picture></a>
 <a href="https://exp.stakevillage.net/arkeo-mainnet/staking/arkeovaloper1xq5lknggw5vnuqp07tls95ajapurssjykjna36"><picture><source media="(max-width: 767px)" srcset="assets/phone/validator-arkeo.42ac008b.svg"><img src="assets/validator-arkeo.11953fa2.svg" alt="Arkeo mainnet validator, open in the Stake Village explorer" width="50%" align="top"></picture></a><a href="https://github.com/Malinp788"><picture><source media="(max-width: 767px)" srcset="assets/phone/completed-2.faec385d.svg"><img src="assets/completed-2.d02a26fe.svg" alt="" width="50%" align="top"></picture></a>
 <a href="https://exp.stakevillage.net/odiseo-testnet/staking/odiseovaloper1zlx6vem6m9795apfp08we4q85x2m2788kshly2"><picture><source media="(max-width: 767px)" srcset="assets/phone/validator-odiseo.0f47f1c8.svg"><img src="assets/validator-odiseo.c521538e.svg" alt="Odiseo testnet validator, open in the Stake Village explorer" width="50%" align="top"></picture></a><a href="https://github.com/Malinp788"><picture><source media="(max-width: 767px)" srcset="assets/phone/completed-3.7a33a3ec.svg"><img src="assets/completed-3.1a693149.svg" alt="" width="50%" align="top"></picture></a>
@@ -17,7 +13,7 @@
 <a href="https://github.com/Malinp788/Hyperliquid-Non-Validator-Guide"><picture><source media="(max-width: 767px)" srcset="assets/phone/guide-hyperliquid.8e873edc.svg"><img src="assets/guide-hyperliquid.653d8224.svg" alt="Hyperliquid testnet: non-validator node guide" width="100%" align="top"></picture></a>
 <a href="https://github.com/Malinp788"><picture><source media="(max-width: 767px)" srcset="assets/phone/title-infrastructure.99b3e943.svg"><img src="assets/title-infrastructure.bfaa2c08.svg" alt="Infrastructure" width="100%" align="top"></picture></a>
 <a href="https://github.com/Malinp788"><picture><source media="(max-width: 767px)" srcset="assets/phone/infrastructure.2baa8eb2.svg"><img src="assets/infrastructure.02779c90.svg" alt="Bare-metal servers and high-performance VDS in the EU, USA and Asia: Hetzner, OVH, GTHost" width="100%" align="top"></picture></a>
-</p>
+</h3>
 
 <details>
 <summary><b>Addresses and public endpoints</b></summary>
