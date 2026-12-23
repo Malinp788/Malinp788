@@ -19,7 +19,7 @@ Independent validator and RPC provider. I operate nodes on Cosmos SDK, EVM and P
 ## Lava Network provider
 
 <p>
-<img src="assets/lava-network.svg" alt="38 chains served through Lava Network: 23 mainnets and 15 testnets, December 2026" width="100%">
+<img src="assets/lava-network.svg" alt="Lava Network RPC and API provider: mainnets and testnets across Ethereum, Cosmos, Polkadot and more" width="100%">
 <img src="assets/lava-chains.svg" alt="Mainnet: Ethereum, Arbitrum, Base, Optimism, Polygon, Starknet, BNB Chain, Avalanche ×3, Fantom, Hyperliquid, Tron, Cosmos Hub, Axelar, Lava, Polkadot Asset Hub, Bitcoin, NEAR, Stellar, Tezos, IOTA, Casper. Testnet: Ethereum Sepolia, Arbitrum Sepolia, Polygon Amoy, BNB Chain, Avalanche, Tron Shasta, Cosmos Hub, Axelar, Westend Asset Hub, Solana, NEAR, Stellar, Tezos, IOTA, Casper. Served previously: Solana, Celestia, Osmosis, Sui, Aptos, Stargaze, Juno, Agoric, Union, Evmos, Canto, Celo, Blast, Fuse, Kakarot, Monad, Sonic, Beacon Chain, Bitcoin Cash, Cardano, Filecoin, Hedera, Koii, Movement, XRP Ledger" width="100%">
 </p>
 
