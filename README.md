@@ -30,7 +30,7 @@ Independent validator and RPC provider. I operate nodes on Cosmos SDK, EVM and P
 | **Lido** with SSV | Node operator | Testnet and mainnet |
 | **Lido** with Obol | Node operator | Testnet |
 | **Nillion** nilChain | Validator | Mainnet |
-| **Galactica** | Validator | – |
+| **Galactica** | Validator | Testnet |
 | **Nibiru** | Validator | Testnet |
 | **0G** | Validator | Testnet |
 | **Entangle** | Validator | Testnet |
