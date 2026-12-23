@@ -15,19 +15,35 @@ Independent validator and RPC provider. I operate nodes on Cosmos SDK, EVM and P
 
 ## Validator roles
 
-| Network | Role | Status | Operator |
-|:--|:--|:--|:--|
-| **Lava** mainnet | Validator | Active | `lava@valoper15wvztmmneq8xcq7ajx2t0hp062jjznm68tll26` |
-| **Arkeo** mainnet | Validator | Active | `arkeovaloper1xq5lknggw5vnuqp07tls95ajapurssjykjna36` |
-| **Odiseo** testnet | Validator | Active | `odiseovaloper1zlx6vem6m9795apfp08we4q85x2m2788kshly2` |
-| **EigenLayer** | Operator | | [Ditto Monika Operator](https://github.com/Malinp788/eigenlayer-operator) |
-| **Nillion** nilChain | Validator | Past | `nillionvaloper1e5f5aq3an0payhd6qdkpsa8ave7z33yn06yuse` |
+### Active
+
+| Network | Role | Operator |
+|:--|:--|:--|
+| **Lava** mainnet | Validator | `lava@valoper15wvztmmneq8xcq7ajx2t0hp062jjznm68tll26` |
+| **Arkeo** mainnet | Validator | `arkeovaloper1xq5lknggw5vnuqp07tls95ajapurssjykjna36` |
+| **Odiseo** testnet | Validator | `odiseovaloper1zlx6vem6m9795apfp08we4q85x2m2788kshly2` |
+| **EigenLayer** | Operator | [Ditto Monika Operator](https://github.com/Malinp788/eigenlayer-operator) |
+
+### Past experience
+
+| Network | Role | Stage |
+|:--|:--|:--|
+| **Lido** with SSV | Node operator | Testnet and mainnet |
+| **Lido** with Obol | Node operator | Testnet |
+| **Nillion** nilChain | Validator | Mainnet |
+| **Nibiru** | Validator | Testnet |
+| **0G** | Validator | Testnet |
+| **Entangle** | Validator | Testnet |
 
 ## Lava Network provider
 
 I serve RPC and API traffic through [Lava Network](https://www.lavanet.xyz/) on **38 chains: 23 mainnets and 15 testnets** (December 2026).
 
+Over time I have supported every network available on Lava, archive nodes included.
+
 **Provider address:** `lava@1pew9nxdepfnap3mkkcmvkemls4c5uets9rqq2h`
+
+### Served now
 
 | Ecosystem | Mainnet | Testnet |
 |:--|:--|:--|
@@ -37,7 +53,15 @@ I serve RPC and API traffic through [Lava Network](https://www.lavanet.xyz/) on 
 | **Polkadot** | Asset Hub | Westend Asset Hub |
 | **Other** | Bitcoin, NEAR, Stellar, Tezos, IOTA, Casper | Solana, NEAR, Stellar, Tezos, IOTA, Casper |
 
-Archive data is available on many of these networks, including Ethereum, Arbitrum, Base, Optimism, Polygon and BNB Chain.
+**Archive data** is available on 20 of these chains: Ethereum, Arbitrum, Base, Optimism, Polygon, BNB Chain, Avalanche, Fantom, Hyperliquid, Tron, Tezos and IOTA, including several testnets.
+
+### Served previously
+
+| Ecosystem | Networks |
+|:--|:--|
+| **EVM** | Berachain, Blast, Canto, Celo, Evmos, Fuse, Kakarot, Monad, Sonic, Ethereum Beacon Chain |
+| **Cosmos** | Agoric, Celestia, Juno, Osmosis, Secret Network, Stargaze, Union |
+| **Other** | Aptos, Bitcoin Cash, Cardano, Filecoin, Hedera, Koii, Movement, Solana mainnet, Sui, XRP Ledger |
 
 ## Public endpoints
 
