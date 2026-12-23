@@ -1,56 +1,79 @@
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Monika, Beauty Validator. Nodes, validators, RPC and API." width="100%">
-</picture>
+  <img src="assets/header.svg" alt="Monika, validator and RPC provider. Blockchain node infrastructure." width="100%">
 </p>
 
-I run nodes and validate networks. Even the most serious blockchains need a feminine touch: beautiful, functional and tasteful. 💖
+<p align="center">
+  <a href="#validator-roles">Validator roles</a> &nbsp;·&nbsp;
+  <a href="#lava-network-provider">Lava provider</a> &nbsp;·&nbsp;
+  <a href="#node-guides">Node guides</a> &nbsp;·&nbsp;
+  <a href="#infrastructure">Infrastructure</a>
+</p>
 
-🎓 Graduate of **Validator School POSTHUMAN**
+## About
 
-## What I do
+Independent validator and RPC provider. I operate nodes on Cosmos SDK, EVM and Polkadot networks and have joined 50+ testnets and mainnets, often at an early stage. Graduate of Validator School POSTHUMAN.
 
-- **Validation:** nodes in Cosmos SDK, EVM, Polkadot and other ecosystems, with ~100% uptime
-- **Early networks:** early node runner in 50+ testnets and mainnets
-- **RPC and API:** endpoints for dApps in 20+ chains, including Ethereum, NEAR, Arbitrum, Cosmos Hub and Celestia
+## Validator roles
+
+| Network | Role | Status | Operator |
+|:--|:--|:--|:--|
+| **Lava** mainnet | Validator | Active | `lava@valoper15wvztmmneq8xcq7ajx2t0hp062jjznm68tll26` |
+| **Arkeo** mainnet | Validator | Active | `arkeovaloper1xq5lknggw5vnuqp07tls95ajapurssjykjna36` |
+| **Odiseo** testnet | Validator | Active | `odiseovaloper1zlx6vem6m9795apfp08we4q85x2m2788kshly2` |
+| **EigenLayer** | Operator | | [Ditto Monika Operator](https://github.com/Malinp788/eigenlayer-operator) |
+| **Nillion** nilChain | Validator | Past | `nillionvaloper1e5f5aq3an0payhd6qdkpsa8ave7z33yn06yuse` |
+
+## Lava Network provider
+
+I serve RPC and API traffic through [Lava Network](https://www.lavanet.xyz/) on **38 chains: 23 mainnets and 15 testnets** (December 2026).
+
+**Provider address:** `lava@1pew9nxdepfnap3mkkcmvkemls4c5uets9rqq2h`
+
+| Ecosystem | Mainnet | Testnet |
+|:--|:--|:--|
+| **Ethereum and L2** | Ethereum, Arbitrum, Base, Optimism, Polygon, Starknet | Sepolia, Arbitrum Sepolia, Polygon Amoy |
+| **Other smart contract L1** | BNB Chain, Avalanche (3 services), Fantom, Hyperliquid, Tron | BNB Chain, Avalanche, Tron Shasta |
+| **Cosmos** | Cosmos Hub, Axelar, Lava | Cosmos Hub, Axelar |
+| **Polkadot** | Asset Hub | Westend Asset Hub |
+| **Other** | Bitcoin, NEAR, Stellar, Tezos, IOTA, Casper | Solana, NEAR, Stellar, Tezos, IOTA, Casper |
+
+Archive data is available on many of these networks, including Ethereum, Arbitrum, Base, Optimism, Polygon and BNB Chain.
+
+## Public endpoints
+
+**Odiseo testnet**, listed in the [Cosmos chain registry](https://github.com/cosmos/chain-registry/blob/master/testnets/daodiseotestnet/chain.json):
+
+| Service | Address |
+|:--|:--|
+| RPC | `https://rpc.odiseo-testnet.liorafusion.org` |
+| REST | `https://api.odiseo-testnet.liorafusion.org` |
+| gRPC | `grpc.odiseo-testnet.liorafusion.org:443` |
 
 ## Node guides
 
-Step-by-step instructions, written in Russian.
+Step-by-step instructions in Russian.
 
-| Network | Guide |
-|:--|:--|
-| **Arkeo** mainnet | [Node and validator setup](https://github.com/Malinp788/Arkeo-Install) |
-| **Polygon** Amoy | [Heimdall v2 sentry node](https://github.com/Malinp788/Heimdall-Instructions) |
-| **Hyperliquid** testnet | [Non-validator node](https://github.com/Malinp788/Hyperliquid-Non-Validator-Guide) |
+| Guide | Network | Covers |
+|:--|:--|:--|
+| [Arkeo node](https://github.com/Malinp788/Arkeo-Install) | Arkeo mainnet | Installation, snapshot, wallet, validator registration |
+| [Heimdall v2](https://github.com/Malinp788/Heimdall-Instructions) | Polygon Amoy | Sentry node, genesis, snapshot |
+| [Hyperliquid node](https://github.com/Malinp788/Hyperliquid-Non-Validator-Guide) | Hyperliquid testnet | Non-validator node, monitoring, common errors |
 
-## Public work
+## Infrastructure
 
-- **Cosmos chain registry:** my RPC, REST and gRPC endpoints are listed for the [Odiseo testnet](https://github.com/cosmos/chain-registry/blob/master/testnets/daodiseotestnet/chain.json)
-- **EigenLayer:** metadata for my operator, [Ditto Monika Operator](https://github.com/Malinp788/eigenlayer-operator)
-- **Galactica:** a node [address book](https://github.com/Malinp788/Galactica)
+Bare-metal servers and high-performance VDS in data centers across the EU, USA and Asia. Hosting providers: Hetzner, OVH and GTHost.
 
 <details>
-<summary><b>Smart contract practice on the Swisstronik testnet</b></summary>
+<summary><b>Smart contract practice, Swisstronik testnet</b></summary>
 <br>
 
 | Repository | Contract |
 |:--|:--|
-| [CFNEW](https://github.com/Malinp788/CFNEW) | Stored message with read and write functions |
-| [LOY](https://github.com/Malinp788/LOY) | The same message contract behind an upgradeable proxy |
+| [CFNEW](https://github.com/Malinp788/CFNEW) | Stored message |
+| [LOY](https://github.com/Malinp788/LOY) | Upgradeable proxy |
 | [CFMINT](https://github.com/Malinp788/CFMINT) | ERC-20 token |
 | [CFMINT721](https://github.com/Malinp788/CFMINT721) | ERC-721 NFT |
-| [CFMINTPRC20](https://github.com/Malinp788/CFMINTPRC20) | PERC-20 token with private balances |
+| [CFMINTPRC20](https://github.com/Malinp788/CFMINTPRC20) | Token with private balances |
 | [DEPL](https://github.com/Malinp788/DEPL) | NFT with private ownership data |
 
 </details>
-
-## Hardware
-
-Bare-metal servers and high-performance VDS in data centers across the EU, USA and Asia: [Hetzner](https://hetzner.com/), [OVH](https://ca.ovh.com/), [GTHost](https://gthost.com/).
-
-## Philosophy
-
-> Blockchain isn't just technology. It's a religion.
-> If a blockchain isn't decentralized, it's just a database. I make sure nodes are for everyone!
