@@ -1,5 +1,5 @@
 <p>
-<img src="assets/header.svg" alt="Beauty Validator, Monika. Validator and RPC provider" width="100%">
+<a href="https://github.com/Malinp788"><img src="assets/header.svg" alt="Beauty Validator, Monika. Validator and RPC provider" width="100%"></a>
 </p>
 
 Independent validator and RPC provider. I operate nodes on Cosmos SDK, EVM and Polkadot networks and have joined 50+ testnets and mainnets, often at an early stage. Graduate of Validator School POSTHUMAN.
@@ -7,7 +7,7 @@ Independent validator and RPC provider. I operate nodes on Cosmos SDK, EVM and P
 ## Validators
 
 <p>
-<img src="assets/past-roles.svg" alt="Completed roles: node operator in Lido with SSV (testnet and mainnet) and Lido with Obol (testnet); validator in Nillion (mainnet), Galactica, Nibiru, 0G and Entangle (testnets)" width="47%" align="right">
+<a href="https://github.com/Malinp788#validators"><img src="assets/past-roles.svg" alt="Completed roles: node operator in Lido with SSV (testnet and mainnet) and Lido with Obol (testnet); validator in Nillion (mainnet), Galactica, Nibiru, 0G and Entangle (testnets)" width="47%" align="right"></a>
 <a href="https://exp.stakevillage.net/lava-mainnet/staking/lava@valoper15wvztmmneq8xcq7ajx2t0hp062jjznm68tll26"><img src="assets/validator-lava.svg" alt="Lava mainnet validator, open in the Stake Village explorer" width="46%"></a>
 <a href="https://exp.stakevillage.net/arkeo-mainnet/staking/arkeovaloper1xq5lknggw5vnuqp07tls95ajapurssjykjna36"><img src="assets/validator-arkeo.svg" alt="Arkeo mainnet validator, open in the Stake Village explorer" width="46%"></a>
 <a href="https://exp.stakevillage.net/odiseo-testnet/staking/odiseovaloper1zlx6vem6m9795apfp08we4q85x2m2788kshly2"><img src="assets/validator-odiseo.svg" alt="Odiseo testnet validator, open in the Stake Village explorer" width="46%"></a>
@@ -17,8 +17,8 @@ Independent validator and RPC provider. I operate nodes on Cosmos SDK, EVM and P
 ## Lava Network provider
 
 <p>
-<img src="assets/lava-network.svg" alt="Lava Network RPC and API provider: mainnets and testnets across Ethereum, Cosmos, Polkadot and more" width="100%">
-<img src="assets/lava-chains.svg" alt="Mainnet: Ethereum, Arbitrum, Base, Optimism, Polygon, Starknet, BNB Chain, Avalanche ×3, Fantom, Hyperliquid, Tron, Cosmos Hub, Axelar, Lava, Polkadot Asset Hub, Bitcoin, NEAR, Stellar, Tezos, IOTA, Casper. Testnet: Ethereum Sepolia, Arbitrum Sepolia, Polygon Amoy, BNB Chain, Avalanche, Tron Shasta, Cosmos Hub, Axelar, Westend Asset Hub, Solana, NEAR, Stellar, Tezos, IOTA, Casper. Served previously: Solana, Celestia, Osmosis, Sui, Aptos, Stargaze, Juno, Agoric, Union, Evmos, Canto, Celo, Blast, Fuse, Kakarot, Monad, Sonic, Beacon Chain, Bitcoin Cash, Cardano, Filecoin, Hedera, Koii, Movement, XRP Ledger" width="100%">
+<a href="https://info.lavanet.xyz/provider/lava@1pew9nxdepfnap3mkkcmvkemls4c5uets9rqq2h"><img src="assets/lava-network.svg" alt="Lava Network RPC and API provider: mainnets and testnets across Ethereum, Cosmos, Polkadot and more" width="100%"></a>
+<a href="https://info.lavanet.xyz/provider/lava@1pew9nxdepfnap3mkkcmvkemls4c5uets9rqq2h"><img src="assets/lava-chains.svg" alt="Mainnet: Ethereum, Arbitrum, Base, Optimism, Polygon, Starknet, BNB Chain, Avalanche ×3, Fantom, Hyperliquid, Tron, Cosmos Hub, Axelar, Lava, Polkadot Asset Hub, Bitcoin, NEAR, Stellar, Tezos, IOTA, Casper. Testnet: Ethereum Sepolia, Arbitrum Sepolia, Polygon Amoy, BNB Chain, Avalanche, Tron Shasta, Cosmos Hub, Axelar, Westend Asset Hub, Solana, NEAR, Stellar, Tezos, IOTA, Casper. Served previously: Solana, Celestia, Osmosis, Sui, Aptos, Stargaze, Juno, Agoric, Union, Evmos, Canto, Celo, Blast, Fuse, Kakarot, Monad, Sonic, Beacon Chain, Bitcoin Cash, Cardano, Filecoin, Hedera, Koii, Movement, XRP Ledger" width="100%"></a>
 </p>
 
 ## Node guides
@@ -34,7 +34,7 @@ Step-by-step instructions in Russian.
 ## Infrastructure
 
 <p>
-<img src="assets/infrastructure.svg" alt="Bare-metal servers and high-performance VDS in the EU, USA and Asia: Hetzner, OVH, GTHost" width="100%">
+<a href="https://github.com/Malinp788#infrastructure"><img src="assets/infrastructure.svg" alt="Bare-metal servers and high-performance VDS in the EU, USA and Asia: Hetzner, OVH, GTHost" width="100%"></a>
 </p>
 
 <details>
