@@ -1,5 +1,5 @@
 <p>
-<img src="assets/header.svg" alt="Beauty Validator, Monika" width="100%">
+<img src="assets/header.svg" alt="Beauty Validator, Monika. Validator and RPC provider" width="100%">
 </p>
 
 <p>
