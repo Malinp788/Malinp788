@@ -7,13 +7,11 @@ Independent validator and RPC provider. I operate nodes on Cosmos SDK, EVM and P
 ## Validators
 
 <p>
-<a href="https://exp.stakevillage.net/lava-mainnet/staking/lava@valoper15wvztmmneq8xcq7ajx2t0hp062jjznm68tll26"><img src="assets/validator-lava.svg" alt="Lava mainnet validator, open in the Stake Village explorer" width="100%"></a>
-<a href="https://exp.stakevillage.net/arkeo-mainnet/staking/arkeovaloper1xq5lknggw5vnuqp07tls95ajapurssjykjna36"><img src="assets/validator-arkeo.svg" alt="Arkeo mainnet validator, open in the Stake Village explorer" width="100%"></a>
-<a href="https://exp.stakevillage.net/odiseo-testnet/staking/odiseovaloper1zlx6vem6m9795apfp08we4q85x2m2788kshly2"><img src="assets/validator-odiseo.svg" alt="Odiseo testnet validator, open in the Stake Village explorer" width="100%"></a>
-</p>
-
-<p>
-<img src="assets/past-roles.svg" alt="Earlier roles: node operator in Lido with SSV (testnet and mainnet) and Lido with Obol (testnet); validator in Nillion (mainnet), Galactica, Nibiru, 0G and Entangle (testnets)" width="100%">
+<img src="assets/past-roles.svg" alt="Completed roles: node operator in Lido with SSV (testnet and mainnet) and Lido with Obol (testnet); validator in Nillion (mainnet), Galactica, Nibiru, 0G and Entangle (testnets)" width="47%" align="right">
+<a href="https://exp.stakevillage.net/lava-mainnet/staking/lava@valoper15wvztmmneq8xcq7ajx2t0hp062jjznm68tll26"><img src="assets/validator-lava.svg" alt="Lava mainnet validator, open in the Stake Village explorer" width="46%"></a>
+<a href="https://exp.stakevillage.net/arkeo-mainnet/staking/arkeovaloper1xq5lknggw5vnuqp07tls95ajapurssjykjna36"><img src="assets/validator-arkeo.svg" alt="Arkeo mainnet validator, open in the Stake Village explorer" width="46%"></a>
+<a href="https://exp.stakevillage.net/odiseo-testnet/staking/odiseovaloper1zlx6vem6m9795apfp08we4q85x2m2788kshly2"><img src="assets/validator-odiseo.svg" alt="Odiseo testnet validator, open in the Stake Village explorer" width="46%"></a>
+<br clear="all">
 </p>
 
 ## Lava Network provider
