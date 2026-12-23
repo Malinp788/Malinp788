@@ -17,11 +17,11 @@ Independent validator and RPC provider. I operate nodes on Cosmos SDK, EVM and P
 
 ### Active
 
-| Network | Role | Operator |
-|:--|:--|:--|
-| **Lava** mainnet | Validator | `lava@valoper15wvztmmneq8xcq7ajx2t0hp062jjznm68tll26` |
-| **Arkeo** mainnet | Validator | `arkeovaloper1xq5lknggw5vnuqp07tls95ajapurssjykjna36` |
-| **Odiseo** testnet | Validator | `odiseovaloper1zlx6vem6m9795apfp08we4q85x2m2788kshly2` |
+| Network | Role | Operator | Explorer |
+|:--|:--|:--|:--|
+| **Lava** mainnet | Validator | `lava@valoper15wvztmmneq8xcq7ajx2t0hp062jjznm68tll26` | [Stake Village](https://exp.stakevillage.net/lava-mainnet/staking/lava@valoper15wvztmmneq8xcq7ajx2t0hp062jjznm68tll26) |
+| **Arkeo** mainnet | Validator | `arkeovaloper1xq5lknggw5vnuqp07tls95ajapurssjykjna36` | [Stake Village](https://exp.stakevillage.net/arkeo-mainnet/staking/arkeovaloper1xq5lknggw5vnuqp07tls95ajapurssjykjna36) |
+| **Odiseo** testnet | Validator | `odiseovaloper1zlx6vem6m9795apfp08we4q85x2m2788kshly2` | [Stake Village](https://exp.stakevillage.net/odiseo-testnet/staking/odiseovaloper1zlx6vem6m9795apfp08we4q85x2m2788kshly2) |
 
 ### Past experience
 
